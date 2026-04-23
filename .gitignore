@@ -1,0 +1,18 @@
+# Large data files
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.pkl
+
+# FRED API key Ñ redact in main.py before pushing!
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Results (optional Ñ remove lines below if you want results on GitHub)
+# results/
